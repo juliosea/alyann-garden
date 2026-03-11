@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Jardin d'Alyann</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="scene-container" aria-hidden="true"></div>
+
+    <div id="intro" role="dialog" aria-label="Introduction romantique">
+      <div class="rose-wrap">
+        <div class="rose-glow"></div>
+        <div class="rose" aria-hidden="true">
+          <span class="petal" style="--i: 0"></span>
+          <span class="petal" style="--i: 1"></span>
+          <span class="petal" style="--i: 2"></span>
+          <span class="petal" style="--i: 3"></span>
+          <span class="petal" style="--i: 4"></span>
+          <span class="petal" style="--i: 5"></span>
+          <span class="petal" style="--i: 6"></span>
+          <span class="petal" style="--i: 7"></span>
+          <span class="core"></span>
+          <span class="stem"></span>
+        </div>
+      </div>
+      <p id="intro-text">Pour Alyann &#10084;&#65039;</p>
+    </div>
+
+    <main id="ui-layer">
+      <header id="hud">
+        <h1>Alyann &#10084;&#65039; Jules</h1>
+        <p class="subtitle">Nous sommes ensemble depuis :</p>
+
+        <div id="counter" aria-live="polite">
+          <div class="time-box">
+            <span id="days">0</span>
+            <small>jours</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">0</span>
+            <small>heures</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">0</span>
+            <small>minutes</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">0</span>
+            <small>secondes</small>
+          </div>
+        </div>
+
+        <p class="legend">Chaque fleur repr&eacute;sente un jour pass&eacute; ensemble.</p>
+        <p id="love-meter">Niveau d'amour : infini</p>
+        <p id="season-label"></p>
+      </header>
+
+      <section id="daily-message" aria-live="polite">
+        <h2>Message du jour</h2>
+        <p id="message-text"></p>
+      </section>
+
+      <button id="music-toggle" type="button">Lancer la musique</button>
+
+      <div id="secret-message" class="toast" role="status">
+        Tu es mon endroit pr&eacute;f&eacute;r&eacute;.
+      </div>
+
+      <div id="birthday-banner" class="event-banner" role="status">
+        Joyeux anniversaire Alyann &#10084;&#65039;<br />
+        Aujourd&rsquo;hui le jardin fleurit pour toi.
+      </div>
+
+      <div id="hundred-banner" class="event-banner" role="status">
+        100 jours avec toi &#10084;&#65039;<br /><br />
+        Et honn&ecirc;tement&hellip;<br />
+        je crois que c&rsquo;est l&rsquo;une des plus belles choses<br />
+        qui me soit arriv&eacute;e.
+      </div>
+
+      <aside id="treasure-panel" aria-label="Coffre secret">
+        <h3>Coffre secret</h3>
+        <p>Ajoute une video ou un audio romantique dans <code>/assets</code> pour le personnaliser.</p>
+        <audio controls preload="none" src="assets/music.mp3"></audio>
+        <button id="treasure-close" type="button">Fermer</button>
+      </aside>
+    </main>
+
+    <audio id="bg-music" preload="none" loop muted src="assets/music.mp3"></audio>
+
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
